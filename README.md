@@ -15,7 +15,8 @@ This project moves into a new domain — household energy — while building on 
 - Python
 - Pandas and NumPy
 - Scikit-learn
-- Matplotlib
+- Matplotlib and Seaborn
+- Jupyter Notebook
 - Streamlit
 - Joblib
 
@@ -39,6 +40,7 @@ Model performance is reported using:
 ```text
 Energy-Bill-Forecaster/
 ├── app.py
+├── energy_bill_eda.ipynb
 ├── model.py
 ├── requirements.txt
 ├── README.md
@@ -64,6 +66,12 @@ Launch the application:
 
 ```bash
 streamlit run app.py
+```
+
+Open the exploratory data analysis notebook:
+
+```bash
+jupyter notebook energy_bill_eda.ipynb
 ```
 
 ## Dataset
