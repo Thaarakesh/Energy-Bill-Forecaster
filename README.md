@@ -5,6 +5,10 @@ The Energy Bill Forecaster is a Machine Learning project that predicts monthly h
 
 This project moves into a new domain — household energy — while building on data analysis, regression modelling, and Streamlit app development.
 
+## App Screenshot
+
+![Energy Bill Forecaster Streamlit app](images/app-screenshot.svg)
+
 ## Objectives
 - Predict monthly electricity units consumed.
 - Estimate the monthly electricity bill from a user-selected tariff.
@@ -44,6 +48,8 @@ Energy-Bill-Forecaster/
 ├── model.py
 ├── requirements.txt
 ├── README.md
+├── images/
+│   └── app-screenshot.svg
 └── dataset/
     └── energy_data.csv
 ```

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <rect width="1200" height="54" fill="#0e1117"/>
+  <circle cx="34" cy="27" r="7" fill="#ff4b4b"/>
+  <circle cx="58" cy="27" r="7" fill="#faca2b"/>
+  <circle cx="82" cy="27" r="7" fill="#21c354"/>
+  <rect x="120" y="14" width="520" height="26" rx="13" fill="#262730"/>
+  <text x="140" y="32" font-family="Arial, sans-serif" font-size="14" fill="#fafafa">localhost:8501</text>
+  <text x="90" y="122" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#0e1117">⚡ Energy Bill Forecaster</text>
+  <text x="90" y="156" font-family="Arial, sans-serif" font-size="19" fill="#31333f">Predict monthly electricity units and estimate your bill from household and appliance usage.</text>
+
+  <text x="90" y="212" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#0e1117">Enter household details</text>
+
+  <g font-family="Arial, sans-serif" font-size="16" fill="#31333f">
+    <text x="90" y="252">Month</text><text x="520" y="252" text-anchor="end" font-weight="bold">6</text>
+    <rect x="90" y="264" width="430" height="6" rx="3" fill="#d5dae5"/><rect x="90" y="264" width="195" height="6" rx="3" fill="#ff4b4b"/><circle cx="285" cy="267" r="11" fill="#ff4b4b" stroke="#ffffff" stroke-width="3"/>
+    <text x="90" y="312">Average temperature (°C)</text><text x="520" y="312" text-anchor="end" font-weight="bold">32.0</text>
+    <rect x="90" y="324" width="430" height="6" rx="3" fill="#d5dae5"/><rect x="90" y="324" width="244" height="6" rx="3" fill="#ff4b4b"/><circle cx="334" cy="327" r="11" fill="#ff4b4b" stroke="#ffffff" stroke-width="3"/>
+    <text x="90" y="372">Household size</text><text x="520" y="372" text-anchor="end" font-weight="bold">4</text>
+    <rect x="90" y="384" width="430" height="6" rx="3" fill="#d5dae5"/><rect x="90" y="384" width="143" height="6" rx="3" fill="#ff4b4b"/><circle cx="233" cy="387" r="11" fill="#ff4b4b" stroke="#ffffff" stroke-width="3"/>
+    <text x="90" y="432">AC usage (hours/day)</text><text x="520" y="432" text-anchor="end" font-weight="bold">4.0</text>
+    <rect x="90" y="444" width="430" height="6" rx="3" fill="#d5dae5"/><rect x="90" y="444" width="108" height="6" rx="3" fill="#ff4b4b"/><circle cx="198" cy="447" r="11" fill="#ff4b4b" stroke="#ffffff" stroke-width="3"/>
+    <text x="90" y="492">Fan usage (hours/day)</text><text x="520" y="492" text-anchor="end" font-weight="bold">10.0</text>
+    <rect x="90" y="504" width="430" height="6" rx="3" fill="#d5dae5"/><rect x="90" y="504" width="179" height="6" rx="3" fill="#ff4b4b"/><circle cx="269" cy="507" r="11" fill="#ff4b4b" stroke="#ffffff" stroke-width="3"/>
+    <text x="90" y="552">Number of appliances</text><text x="520" y="552" text-anchor="end" font-weight="bold">8</text>
+    <rect x="90" y="564" width="430" height="6" rx="3" fill="#d5dae5"/><rect x="90" y="564" width="125" height="6" rx="3" fill="#ff4b4b"/><circle cx="215" cy="567" r="11" fill="#ff4b4b" stroke="#ffffff" stroke-width="3"/>
+  </g>
+
+  <rect x="90" y="606" width="190" height="48" rx="8" fill="#ffffff" stroke="#d5dae5" stroke-width="2"/>
+  <text x="185" y="637" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#0e1117">Predict bill</text>
+
+  <rect x="640" y="196" width="470" height="300" rx="16" fill="#f0f2f6"/>
+  <text x="680" y="248" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#0e1117">Prediction</text>
+  <rect x="680" y="276" width="390" height="76" rx="10" fill="#d3f4df"/>
+  <text x="706" y="322" font-family="Arial, sans-serif" font-size="21" fill="#177245">Predicted consumption: 336 units</text>
+  <rect x="680" y="372" width="390" height="76" rx="10" fill="#d3f4df"/>
+  <text x="706" y="418" font-family="Arial, sans-serif" font-size="21" fill="#177245">Estimated bill: ₹2,184.00</text>
+  <text x="680" y="482" font-family="Arial, sans-serif" font-size="15" fill="#5b5d6b">Tariff: ₹6.50 per unit · Previous units: 220</text>
+
+  <text x="640" y="552" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#0e1117">Consumption pattern in the sample data</text>
+  <line x1="660" y1="690" x2="1090" y2="690" stroke="#d5dae5" stroke-width="2"/>
+  <polyline points="660,648 699,652 738,645 777,629 816,630 855,601 894,616 933,641 972,652 1011,644 1050,646 1090,657" fill="none" stroke="#ff4b4b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#ff4b4b"><circle cx="660" cy="648" r="5"/><circle cx="738" cy="645" r="5"/><circle cx="816" cy="630" r="5"/><circle cx="855" cy="601" r="6"/><circle cx="933" cy="641" r="5"/><circle cx="1011" cy="644" r="5"/><circle cx="1090" cy="657" r="5"/></g>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#5b5d6b"><text x="652" y="716">Jan</text><text x="847" y="716">Jun</text><text x="1078" y="716">Dec</text></g>
+</svg>
